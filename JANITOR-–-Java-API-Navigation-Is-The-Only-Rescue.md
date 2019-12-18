@@ -8,7 +8,7 @@ Inserts a navigation tree for modules, packages and types (interfaces, classes, 
 
 ### Easiest & Quickest ###
 
-  1. Go to [the scripts page][janitor] and select <kbd>Raw</kbd> there. This should start the installation process of your browser's userscript add-on
+  1. Go to [the scripts page][janitor-user-code] and select <kbd>Raw</kbd> there. This should start the installation process of your browser's userscript add-on
   2. Install
   3. Enjoy!
 
