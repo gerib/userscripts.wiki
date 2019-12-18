@@ -10,5 +10,7 @@ This repository contains userscripts for [Tampermonkey][TM], [Greasemonkey][GM],
 
   NOTE: Firefox only, at the moment. (See NOTE in [the script's library code][janitor-lib-code] for the reason why.)
 
+[TM]: https://www.tampermonkey.net/
+[GM]: https://www.greasespot.net/
 [janitor-wiki]: https://github.com/gerib/userscripts/wiki/JANITOR-%E2%80%93-Java-API-Navigation-Is-The-Only-Rescue
 [janitor-lib-code]: https://github.com/gerib/userscripts/blob/master/janitor/janitor.lib.js
