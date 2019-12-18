@@ -4,6 +4,8 @@ Inserts a navigation tree for modules, packages and types (interfaces, classes, 
 
 ![https://i.imgur.com/aZzl6Vs.png|alt=JANITOR – Java API Navigation Is The Only Rescue][img]
 
+NOTE: Firefox only, at the moment. (See NOTE in [the script's library code][janitor-lib-code] for the reason why.)
+
 ## Installation ##
 
 ### Easiest & Quickest ###
@@ -23,5 +25,6 @@ Inserts a navigation tree for modules, packages and types (interfaces, classes, 
   7. <kbd>Ctrl</kbd>+<kbd>S</kbd> to save
   8. Enjoy!
 
-[janitor-user-code]: https://github.com/gerib/userscripts/blob/master/janitor/janitor.user.js
 [img]: https://i.imgur.com/aZzl6Vs.png
+[janitor-user-code]: https://github.com/gerib/userscripts/blob/master/janitor/janitor.user.js
+[janitor-lib-code]: https://github.com/gerib/userscripts/blob/master/janitor/janitor.lib.js
