@@ -19,7 +19,7 @@ NOTE: Firefox only, at the moment. (See NOTE in [the script's library code][jani
   1. Create a new userscript in your browser's userscript add-on
   2. Go to [the scripts page][janitor-user-code] and select all the code there (with the mouse, not with <kbd>Ctrl</kbd>+<kbd>A</kbd>!)
   3. <kbd>Ctrl</kbd>+<kbd>C</kbd> to clipboard
-  4. Go to the new userscript created at i. above
+  4. Go to the new userscript created at 1. above
   5. <kbd>Ctrl</kbd>+<kbd>A</kbd> to select all (template) code there
   6. <kbd>Ctrl</kbd>+<kbd>V</kbd> to overwrite with the script's code
   7. <kbd>Ctrl</kbd>+<kbd>S</kbd> to save
