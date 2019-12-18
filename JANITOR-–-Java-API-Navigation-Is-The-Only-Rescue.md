@@ -2,7 +2,7 @@
 
 Inserts a navigation tree for modules, packages and types (interfaces, classes, enums, exceptions, errors, annotations) into the Javadoc pages of Java 11+.
 
-
+[![JANITOR – Java API Navigation Is The Only Rescue][img]][img]
 
 ## Installation ##
 
@@ -15,7 +15,7 @@ Inserts a navigation tree for modules, packages and types (interfaces, classes, 
 ### Less easy & quick ###
 
   1. Create a new userscript in your browser's userscript add-on
-  2. Go to [the scripts page][JANITOR] and select all the code there (with the mouse, not with <kbd>Ctrl</kbd>+<kbd>A</kbd>!)
+  2. Go to [the scripts page][janitor-user-code] and select all the code there (with the mouse, not with <kbd>Ctrl</kbd>+<kbd>A</kbd>!)
   3. <kbd>Ctrl</kbd>+<kbd>C</kbd> to clipboard
   4. Go to the new userscript created at i. above
   5. <kbd>Ctrl</kbd>+<kbd>A</kbd> to select all (template) code there
@@ -23,4 +23,5 @@ Inserts a navigation tree for modules, packages and types (interfaces, classes, 
   7. <kbd>Ctrl</kbd>+<kbd>S</kbd> to save
   8. Enjoy!
 
-[janitor]: https://github.com/gerib/userscripts/blob/master/janitor/janitor.user.js
+[janitor-user-code]: https://github.com/gerib/userscripts/blob/master/janitor/janitor.user.js
+[img]: https://imgur.com/a/BBhgOGN
