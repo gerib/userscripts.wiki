@@ -2,7 +2,7 @@
 
 Inserts a navigation tree for modules, packages and types (interfaces, classes, enums, exceptions, errors, annotations) into the Javadoc pages of Java 11+.
 
-![https://i.stack.imgur.com/MoPlm.png|alt=JANITOR – Java API Navigation Is The Only Rescue][img]
+[![JANITOR – Java API Navigation Is The Only Rescue][img]][img]
 
 NOTE: Firefox only, at the moment. (See NOTE in [the script's library code][janitor-lib-code] for the reason why.)
 
@@ -25,6 +25,6 @@ NOTE: Firefox only, at the moment. (See NOTE in [the script's library code][jani
   7. <kbd>Ctrl</kbd>+<kbd>S</kbd> to save
   8. Enjoy!
 
-[img]: https://i.imgur.com/aZzl6Vs.png
+[img]: https://i.stack.imgur.com/MoPlm.png
 [janitor-user-code]: https://github.com/gerib/userscripts/blob/master/janitor/janitor.user.js
 [janitor-lib-code]: https://github.com/gerib/userscripts/blob/master/janitor/janitor.lib.js
