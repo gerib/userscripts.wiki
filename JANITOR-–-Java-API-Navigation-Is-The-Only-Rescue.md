@@ -1,3 +1,5 @@
+Inspired by [Stack Overflow question »Missing iFrame view for Javadocs JDK 11 / 12«][SO].
+
 ## Description ##
 
 Inserts a navigation tree for modules, packages and types (interfaces, classes, enums, exceptions, errors, annotations) into the Javadoc pages of Java 11+.
@@ -25,6 +27,7 @@ NOTE: Firefox only, at the moment. (See NOTE in [the script's library code][jani
   7. <kbd>Ctrl</kbd>+<kbd>S</kbd> to save
   8. Enjoy!
 
+[SO]: https://stackoverflow.com/q/51992347/1744774
 [img]: https://i.stack.imgur.com/MoPlm.png
 [janitor-user-code]: https://github.com/gerib/userscripts/blob/master/janitor/janitor.user.js
 [janitor-lib-code]: https://github.com/gerib/userscripts/blob/master/janitor/janitor.lib.js
