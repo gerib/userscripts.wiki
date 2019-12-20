@@ -1,4 +1,4 @@
-Inspired by [Stack Overflow question »Missing iFrame view for Javadocs JDK 11 / 12«][SO].
+Inspired by [Stack Overflow question »Missing iFrame view for Javadocs JDK 11+«][SO].
 
 ## Description ##
 
