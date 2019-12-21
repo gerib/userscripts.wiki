@@ -19,7 +19,7 @@ NOTE: Firefox only, at the moment. (See NOTE in [the script's library code][jani
 ### Less easy & quick ###
 
   1. Create a new userscript in your browser's userscript add-on
-  2. Go to [the scripts page][janitor-user-code] and select all the code there (with the mouse, not with <kbd>Ctrl</kbd>+<kbd>A</kbd>!)
+  2. Go to [the scripts page][janitor-user-code] and select all the code there (with the mouse: <kbd>Left</kbd> at the beginning → <kbd>Shift</kbd>+<kbd>Left</kbd> at the end, not with keyboard's <kbd>Ctrl</kbd>+<kbd>A</kbd>!)
   3. <kbd>Ctrl</kbd>+<kbd>C</kbd> to clipboard
   4. Go to the new userscript created at 1. above
   5. <kbd>Ctrl</kbd>+<kbd>A</kbd> to select all (template) code there
